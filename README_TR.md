@@ -49,7 +49,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/devonicCEO/Devonnic-Sentinel"><b>Devonnic-Sentinel</b></a><br>
+      <a href="https://github.com/devonicCEO/Devonic-Sentinel"><b>Devonic-Sentinel</b></a><br>
       <sub>Hafif, siber temalı sistem izleme aracı</sub>
     </td>
     <td width="50%" valign="top">
