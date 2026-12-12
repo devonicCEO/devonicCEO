@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Hallo, ich bin Umitjan Novruzov 👋</h1>
-<p align="center">Gründer von <b>Devonic</b> · Full Stack Developer</p>
+<p align="center">Full Stack Developer bei <b>Torem İnşaat</b> · Gründer der digitalen Marke <b>Devonic</b></p>
 
 <p align="center">
   <a href="https://umitjannovruzov.me"><img src="https://img.shields.io/badge/umitjannovruzov.me-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="umitjannovruzov.me"></a>

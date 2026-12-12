@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">你好，我是 Umitjan Novruzov 👋</h1>
-<p align="center"><b>Devonic</b> 创始人 · 全栈开发者</p>
+<p align="center"><b>Torem İnşaat</b> 全栈开发者 · 数字品牌 <b>Devonic</b> 创始人</p>
 
 <p align="center">
   <a href="https://umitjannovruzov.me"><img src="https://img.shields.io/badge/umitjannovruzov.me-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="umitjannovruzov.me"></a>

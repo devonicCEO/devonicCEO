@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Merhaba, ben Umitjan Novruzov 👋</h1>
-<p align="center"><b>Devonic</b> kurucusu · Full Stack Developer</p>
+<p align="center"><b>Torem İnşaat</b>'ta Full Stack Developer · Dijital markam <b>Devonic</b>'in kurucusu</p>
 
 <p align="center">
   <a href="https://umitjannovruzov.me"><img src="https://img.shields.io/badge/umitjannovruzov.me-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="umitjannovruzov.me"></a>
